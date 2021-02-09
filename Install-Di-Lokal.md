@@ -2,7 +2,7 @@
 1. PHP >= 7.3 ,
 1. MySQL atau MariaDB,
 
-## Pesiapan
+## Persiapan
 pastikan dikomputer anda sudah terinstall
 1. [xampp](https://www.apachefriends.org/download.html)
 1. [Composer](https://getcomposer.org/download/)
@@ -10,7 +10,7 @@ pastikan dikomputer anda sudah terinstall
 
 ## Tahapan Install
 
-1. Buka Folder **`C:\xampp\htdocs`**, selanjutnya buka terminal (CMD/Git Bash) yang telah diinstall 
+1. Buka Folder **`C:\xampp\htdocs`**, selanjutnya buka terminal CMD/Git Bash
 1. Clone Repo Melalui Terminal Anda Dengan Perintah : **`git clone https://github.com/OpenSID/OpenDK.git`**
 ![dk-installer-4](https://github.com/dirgareborn/opendk-install/blob/main/Capture.JPG)
 1. Selanjutnya ketik **`cd openDK`** 
