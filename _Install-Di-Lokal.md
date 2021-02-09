@@ -1,4 +1,4 @@
-##Spesifikasi minimum server
+## Spesifikasi minimum server
 1. PHP >= 7.3 ,
 1. MySQL atau MariaDB,
 
