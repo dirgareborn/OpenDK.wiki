@@ -2,13 +2,18 @@
 1. PHP >= 7.3 ,
 1. MySQL atau MariaDB,
 
+## Pesiapan
+pastikan dikomputer anda sudah terinstall
+1. [xamp](https://www.apachefriends.org/download.html)
+1. [Composer](https://getcomposer.org/download/)
+
 ## Tahapan Install
 
 1. Buka Folder `C:\xampp\htdocs` 
-1. Clone Repo Melalui Terminal Dengan Perintah : git clone https://github.com/OpenSID/OpenDK.git
-1. cd openDK
-1. composer install
-1. cp .env.example .env
+1. Clone Repo Melalui Terminal Dengan Perintah : `git clone https://github.com/OpenSID/OpenDK.git`
+1. `cd openDK`
+1. `composer install`
+1. `cp .env.example .env`
 1. Hapus file `storage/installed` kalau ada.
 1. Di browser anda, buka url aplikasi anda, misalnya `https://localhost/openDK/public/install`.
 1. Installer akan otomatis terbuka. Klik _Cek Kebutuhan_.
@@ -37,6 +42,3 @@
 ![dk-installer-6](https://user-images.githubusercontent.com/249563/57964579-757c3480-798b-11e9-8a43-e408cc2734c7.jpg)
 
 
-### Baca Juga
-
-* https://dev.to/asapabedi/deploying-laravel-5-applications-on-shared-hosting-without-the-use-of-ssh--16a6
