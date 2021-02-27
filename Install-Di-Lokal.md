@@ -16,7 +16,7 @@ pastikan dikomputer anda sudah terinstall
 1. Selanjutnya ketik **`cd openDK`** 
 1. **`composer install`**
 1. **`php artisan storage:link`**
-1. **`cp .env.example .env`**
+1. **`cp .env.example .env`** (Jika anda menggunakan CMD/Terminal bawaan Windows ganti **cp** menjadi **copy**)
 1. Hapus file **`storage/installed`** kalau ada.
 1. Di browser anda, buka url aplikasi anda, misalnya **`https://localhost/openDK/public/install`**.
 1. Installer akan otomatis terbuka. Klik _Cek Kebutuhan_.
