@@ -1,0 +1,1 @@
+Hak Cipta © 2017 KOMPAK, 2018-2021 [OpenDesa](https://opendesa.id/). Hak cipta dilindungi.
