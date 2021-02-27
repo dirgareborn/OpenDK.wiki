@@ -1,1 +1,1 @@
-Welcome to the OpenDK wiki!
+Panduan Lengkap OpenDK Klik [Disini](https://github.com/OpenSID/OpenDK/wiki)
