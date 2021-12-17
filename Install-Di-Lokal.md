@@ -1,6 +1,6 @@
 ## Spesifikasi minimum server
 1. PHP >= 7.3 ,
-1. MySQL atau MariaDB,
+1. MySQL,
 
 ## Persiapan
 pastikan dikomputer anda sudah terinstall
